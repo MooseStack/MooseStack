@@ -2,7 +2,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/MooseStack?affiliations=OWNER%2CCOLLABORATOR&label=Stars&style=flat-square)](https://github.com/MooseStack?tab=stars)
 [![GitHub repositories](https://img.shields.io/badge/dynamic/json?label=Repositories&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FMooseStack&style=flat-square)](https://github.com/MooseStack?tab=repositories)
 [![GitHub profile views](https://komarev.com/ghpvc/?username=MooseStack&style=flat-square&label=Profile%20views)](https://github.com/MooseStack)
-[![GitHub last commit](https://img.shields.io/github/last-commit/MooseStack/MooseStack?style=flat-square&label=Last%20commit)](https://github.com/MooseStack/MooseStack/commits)
 
 ```console
 ___________________________
